@@ -46,7 +46,7 @@ What failed?
 
 ```text
 Paste the safe error message here.
-````
+```
 
 ## Context
 
@@ -78,25 +78,24 @@ View / Service / Repository / Serializer / Model / Test / URL / Config
 
 ## Related Concepts
 
-* Concept 1
-* Concept 2
-* Concept 3
+- Concept 1
+- Concept 2
+- Concept 3
 
 ## Tags
 
 #django #drf #pytest
-
 ````
 
 ## Rules
 
-- One note per reusable error pattern.
-- Do not store secrets, tokens, passwords, API keys, or private production data.
-- Separate the symptom from the root cause.
-- Keep notes short, searchable, and practical.
-- Prefer prevention rules over long explanations.
-- Store the smallest useful code snippet, not the whole file.
-- Document the layer where the error belongs.
+* One note per reusable error pattern.
+* Do not store secrets, tokens, passwords, API keys, or private production data.
+* Separate the symptom from the root cause.
+* Keep notes short, searchable, and practical.
+* Prefer prevention rules over long explanations.
+* Store the smallest useful code snippet, not the whole file.
+* Document the layer where the error belongs.
 
 ## Example Notes
 
@@ -108,11 +107,10 @@ repository-should-hide-model-exceptions.md
 database-error-wrapping-with-safe-application-error.md
 many-to-many-query-needs-distinct-before-get.md
 unexpected-keyword-argument-in-keyword-only-function.md
-````
+```
 
 ## License
 
 This repository is licensed under Creative Commons Zero v1.0 Universal.
 
-You may copy, modify, distribute, and reuse the contents without permission.
-Attribution is appreciated but not required.
+You may copy, modify, distribute, and reuse the contents without permission. Attribution is appreciated but not required.
